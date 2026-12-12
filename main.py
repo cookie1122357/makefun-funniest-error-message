@@ -4,9 +4,8 @@ import os
 from pathlib import Path
 
 ENTRY = (
-    "ERROR 0x2BAD: Adulting process failed because the laundry has been "
-    "sitting in the washing machine so long that it now legally "
-    "qualifies as my dependent."
+    "ERROR 0x2BAD: Adulting failed — laundry sat in the washer so long "
+    "it now qualifies as my dependent for tax purposes."
 )
 MAX_CHARS = 180
 MAX_WORDS = 25
